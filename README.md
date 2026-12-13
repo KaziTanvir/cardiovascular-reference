@@ -39,3 +39,7 @@ Educational material, not medical advice. Use fictional measurements. Reference 
 ## Verification
 
 Static links and anchors checked. JavaScript syntax checked. Isolated Chromium previews checked for desktop/mobile layouts, calculators, search, quiz scoring, progress/theme state and all four CRUD operations plus backup import/export. Normal local HTTP/file navigation was blocked in the build environment, so browser state was simulated with a storage adapter in the isolated test. Deployment and real localStorage persistence on the final GitHub origin remain to be tested by opening the published site.
+
+
+Live website: https://kazitanvir.github.io/cardiovascular-reference/
+
